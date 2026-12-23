@@ -1,0 +1,6 @@
+{
+  "name": "HITOS - Haldia Institute of Technology Student Management System",
+  "description": "Enterprise-grade Student Management System designed for Subham Ranjan Basak (B.Tech IT, Haldia Institute of Technology) with full CRUD, attendance, academics, analytics, Gemini AI assistant, document analysis, and 3D campus tour.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
